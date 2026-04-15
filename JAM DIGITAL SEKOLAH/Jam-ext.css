@@ -1,0 +1,59 @@
+body {
+  background: rgb(216, 205, 211);
+  font-family: 'Courier New', monospace;
+  text-align: center;
+  margin-top: 100px;
+}
+
+/* Tanggal */
+#tanggal {
+  color: #02110e;
+  font-size: 20px;
+  margin-bottom: 10px;
+}
+
+/* Jam digital */
+#jam {
+  font-size: 60px;
+  color: #030f03;
+  letter-spacing: 5px;
+  text-shadow: 
+    0 0 5px #0b0c0b,
+    0 0 10px #080a08,
+    0 0 20px #050505;
+}
+
+/* Kedip titik */
+.kedip {
+  animation: kedip 1s infinite;
+}
+
+@keyframes kedip {
+  50% {
+    opacity: 0;
+  }
+}
+#jam {
+  font-size: 60px;
+  color: #050505;
+  letter-spacing: 5px;
+  text-shadow: 
+    0 0 5px #0b0e0b,
+    0 0 10px #0c0c0c,
+    0 0 20px #0d0f0d;
+
+  border: 2px solid #080808;   /* ini border */
+  padding: 20px;               /* biar ada jarak dalam */
+  display: inline-block;       /* supaya bordernya rapi */
+  border-radius: 10px;         /* opsional, biar agak bulat */
+}
+body {
+  background: rgb(216, 205, 211);
+  font-family: 'Courier New', monospace;
+
+  display: flex;
+  justify-content: center;   /* tengah horizontal */
+  align-items: center;       /* tengah vertikal */
+  height: 100vh;             /* tinggi penuh layar */
+  margin: 0;
+}
